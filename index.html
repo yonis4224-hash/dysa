@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DYSAFLIX — الصفحة الرئيسية</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <button id="menuToggle" class="menu-toggle" aria-label="قائمة">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#" class="nav-link">الرئيسية</a>
+      <a href="#" class="nav-link">أفلام</a>
+      <a href="#" class="nav-link">مسلسلات</a>
+    </nav>
+    <div class="logo">DYSAFLIX</div>
+    <button id="resetCover" class="reset-cover" title="إعادة الغلاف الافتراضي">⟲</button>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <h1>مرحباً في <span class="logo-in-hero">DYSAFLIX</span></h1>
+        <p>مكتبة أفلام بسيطة لعرض الأغلفة والتفاصيل.</p>
+      </div>
+    </section>
+
+    <section class="movies-section">
+      <h2>أفلام مميزة</h2>
+      <div class="movies-grid">
+        <!-- فيلم 1 -->
+        <article class="movie-card" data-title="أنس السريع" data-cast="أنس - لاعب كرة قدم" data-desc="فيلم رياضي يحكي قصة لاعب شاب وسرعته وإصراره على النجاح.">
+          <img src="images/cover-anas.jpg" alt="غلاف أنس السريع" />
+          <div class="movie-info">
+            <h3>أنس السريع</h3>
+            <p class="meta">رياضة · 2025</p>
+            <div class="actions">
+              <button class="set-cover-btn">استخدام كغلاف للموقع</button>
+              <button class="details-btn">تفاصيل</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- فيلم 2 -->
+        <article class="movie-card" data-title="الكرش الذهبية" data-cast="محمد العبيدي" data-desc="فيلم تاريخي بطولة محمد العبيدي، يروي أحداثاً درامية في حقبة مميزة.">
+          <img src="images/cover-kerash.jpg" alt="غلاف الكرش الذهبية" />
+          <div class="movie-info">
+            <h3>الكرش الذهبية</h3>
+            <p class="meta">تاريخي · 2024</p>
+            <div class="actions">
+              <button class="set-cover-btn">استخدام كغلاف للموقع</button>
+              <button class="details-btn">تفاصيل</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- فيلم 3 -->
+        <article class="movie-card" data-title="تأسيس الأمازيغ" data-cast="عبدو الدريدي" data-desc="دراما تاريخية حول تأسيس وبزوغ ثقافة الأمازيغ بقيادة شخصية محورية.">
+          <img src="images/cover-amazigh.jpg" alt="غلاف تأسيس الأمازيغ" />
+          <div class="movie-info">
+            <h3>تأسيس الأمازيغ</h3>
+            <p class="meta">تاريخي · 2023</p>
+            <div class="actions">
+              <button class="set-cover-btn">استخدام كغلاف للموقع</button>
+              <button class="details-btn">تفاصيل</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- نافذة التفاصيل -->
+  <div id="modal" class="modal hidden" role="dialog" aria-hidden="true">
+    <div class="modal-inner">
+      <button id="modalClose" class="modal-close" aria-label="إغلاق">✕</button>
+      <img id="modalImage" src="" alt="" />
+      <div class="modal-text">
+        <h3 id="modalTitle"></h3>
+        <p id="modalMeta"></p>
+        <p id="modalCast"></p>
+        <p id="modalDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
